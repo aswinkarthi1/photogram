@@ -1,0 +1,6 @@
+{
+    "db_server": "mysql.selfmade.ninja:3306",
+    "db_username": "aswin",
+    "db_password": "*************",
+    "db_name": "aswin"
+}
